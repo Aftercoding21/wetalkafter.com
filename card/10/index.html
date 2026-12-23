@@ -1,0 +1,218 @@
+<!doctype html>
+<!-- Generated from /card/index.html by card/make-pages.py: one page per card design and language, so link previews show that card's photo. Edit card/index.html, then run it again. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>A card for you</title>
+<meta name="description" content="A card sent with After.">
+<meta property="og:title" content="A card for you">
+<meta property="og:description" content="Someone thought of you today.">
+<meta property="og:image" content="https://wetalkafter.com/card/og/10.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ECE7DF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts.css">
+<style>
+  @font-face { font-family: "Lora"; font-style: italic; font-weight: 400; src: url("/card/Lora-Italic.ttf") format("truetype"); font-display: block; }
+  :root {
+    --cream: #ECE7DF; --paper: #F6F3EE; --forest: #2F4436; --brown: #875A47; --ink: #2A2B28; --muted: #5F5B55;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "DM Sans", -apple-system, system-ui, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--sans); }
+  main { width: 100%; max-width: 480px; margin: 0 auto; padding: 32px 16px 40px; text-align: center; }
+  .mark { display: block; width: 93px; height: auto; margin: 0 auto 14px; }
+  h1 { font: 400 30px/1.2 var(--serif); color: var(--ink); margin: 0 0 24px; }
+  .card { position: relative; width: 100%; aspect-ratio: 1080 / 1350; border-radius: 14px; overflow: hidden;
+    background: #3a332c; box-shadow: 0 12px 34px rgba(48, 41, 30, .18); }
+  .card canvas { display: block; width: 100%; height: 100%; }
+  .note { font: 400 20px/1.5 var(--serif); font-style: italic; color: var(--ink); margin: 22px 8px 0; white-space: pre-line; overflow-wrap: anywhere; }
+  .note-by { font-size: 15px; color: var(--muted); margin: 6px 0 0; }
+  .ready { color: var(--muted); margin: 28px 0 22px; }
+  .button { display: block; width: 100%; padding: 16px 20px; border-radius: 999px; background: var(--forest); color: #fff;
+    font: 500 18px/1.2 var(--sans); text-decoration: none; }
+  .button:hover { background: #253629; }
+  .fine { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+  .links { margin: 30px 0 0; font-size: 15px; color: var(--muted); }
+  .links button { background: none; border: 0; padding: 6px 8px; font: inherit; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .report { margin: 18px 0 0; padding: 18px; border-radius: 12px; background: var(--cream); text-align: left; font-size: 15px; }
+  .report textarea { width: 100%; min-height: 80px; margin: 8px 0 12px; padding: 10px 12px; border: 1px solid #cfc8bc; border-radius: 8px; font: inherit; background: #fff; color: var(--ink); }
+  .report .send { background: var(--brown); color: #fff; border: 0; border-radius: 999px; padding: 10px 18px; font: 500 15px var(--sans); cursor: pointer; }
+  .gone { font: 400 20px/1.5 var(--serif); margin: 8px 0 0; }
+  [hidden] { display: none !important; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--brown); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="mark" src="/images/wordmark.png" width="93" height="32" alt="After">
+  <h1 id="title">Someone thought of you today.</h1>
+
+  <div id="cardBox" class="card" hidden><canvas id="card" width="1080" height="1350" role="img"></canvas></div>
+  <p id="note" class="note" hidden></p>
+  <p id="gone" class="gone" hidden></p>
+
+  <p class="ready" id="ready">Whenever you’re ready, we’re here.<br>A place to talk to people who understand.</p>
+  <a class="button" id="find" href="/download/?src=card">Find people who understand</a>
+  <p class="fine" id="free">Real people. Real understanding. Free to download.</p>
+
+  <p class="links" id="links" hidden>
+    <button type="button" id="save">Save this card</button> ·
+    <button type="button" id="reportOpen">Report this card</button>
+  </p>
+  <form class="report" id="report" hidden>
+    <label for="reason" id="reasonLabel">Is something wrong with this card? It will be hidden straight away and our team will look at it. You can say why, if you like.</label>
+    <textarea id="reason" maxlength="300"></textarea>
+    <button class="send" type="submit" id="reportSend">Report this card</button>
+  </form>
+  <p class="fine" id="reported" hidden></p>
+</main>
+<script>
+// Card page (17 Dec 2026). The link is wetalkafter.com/card/?c=<code>.
+// Shows the sender's card with the names and note they chose. Nothing is
+// stored about the person who opens it: the card's open count goes up by one.
+(function () {
+  var API = "https://lnnvivctgxniahykocyy.supabase.co/rest/v1/rpc/";
+  var KEY = "sb_publishable_3WmR6rapfDtYVo3x7rxvEg_HF8UzhUA";
+  var W = 1080, H = 1350;
+  var DEDICATION_Y = { 2: 831 };
+
+  var TEXT = {
+    en: { title: "Someone thought of you today.", ready: "Whenever you’re ready, we’re here.<br>A place to talk to people who understand.",
+      find: "Find people who understand", free: "Real people. Real understanding. Free to download.",
+      save: "Save this card", report: "Report this card",
+      reason: "Is something wrong with this card? It will be hidden straight away and our team will look at it. You can say why, if you like.",
+      reported: "Thank you. The card is hidden and our team will look at it.",
+      gone: "This card is no longer here. Cards stay for 90 days, or until the person who sent it deletes it.",
+      noteBy: "A note from {name}", noteAnon: "A note with the card", forWord: "For", file: "card-from-after.png" },
+    fr: { title: "Quelqu’un a pensé à vous aujourd’hui.", ready: "Quand vous le souhaiterez, nous sommes là.<br>Un lieu pour parler avec des personnes qui comprennent.",
+      find: "Trouver des personnes qui comprennent", free: "De vraies personnes. Une vraie compréhension. Téléchargement gratuit.",
+      save: "Enregistrer cette carte", report: "Signaler cette carte",
+      reason: "Un problème avec cette carte\u00a0? Elle sera masquée tout de suite et notre équipe la regardera. Vous pouvez dire pourquoi, si vous le souhaitez.",
+      reported: "Merci. La carte est masquée et notre équipe va la regarder.",
+      gone: "Cette carte n’est plus disponible. Les cartes restent 90 jours, ou jusqu’à ce que la personne qui l’a envoyée la supprime.",
+      noteBy: "Un mot de {name}", noteAnon: "Un mot avec la carte", forWord: "Pour", file: "carte-after.png" },
+    es: { title: "Alguien ha pensado en ti hoy.", ready: "Cuando quieras, aquí estamos.<br>Un lugar para hablar con personas que entienden.",
+      find: "Encuentra personas que entienden", free: "Personas reales. Comprensión real. Descarga gratuita.",
+      save: "Guardar esta tarjeta", report: "Denunciar esta tarjeta",
+      reason: "¿Algo va mal con esta tarjeta? Se ocultará enseguida y nuestro equipo la revisará. Puedes decir por qué, si quieres.",
+      reported: "Gracias. La tarjeta está oculta y nuestro equipo la revisará.",
+      gone: "Esta tarjeta ya no está disponible. Las tarjetas se mantienen 90 días, o hasta que quien la envió la borra.",
+      noteBy: "Una nota de {name}", noteAnon: "Una nota con la tarjeta", forWord: "Para", file: "tarjeta-after.png" }
+  };
+  // Before the card loads, follow the reader's browser language.
+  var nav = (navigator.language || "en").slice(0, 2);
+  var L = TEXT[nav] ? nav : "en";
+  var $ = function (id) { return document.getElementById(id); };
+
+  function words(l) {
+    L = TEXT[l] ? l : "en";
+    var T = TEXT[L];
+    document.documentElement.lang = L;
+    document.title = T.title.replace(/\.$/, "");
+    $("title").textContent = T.title;
+    $("ready").innerHTML = T.ready;
+    $("find").textContent = T.find;
+    $("free").textContent = T.free;
+    $("save").textContent = T.save;
+    $("reportOpen").textContent = T.report;
+    $("reportSend").textContent = T.report;
+    $("reasonLabel").textContent = T.reason;
+  }
+  words(L);
+
+  function call(fn, body) {
+    return fetch(API + fn, {
+      method: "POST", credentials: "omit", referrerPolicy: "no-referrer",
+      headers: { "apikey": KEY, "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json().catch(function () { return null; }); });
+  }
+
+  function gone() {
+    $("gone").textContent = TEXT[L].gone;
+    $("gone").hidden = false;
+  }
+
+  var code = "";
+  try { code = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9]/gi, "").slice(0, 40); } catch (e) {}
+  if (!code) { gone(); return; }
+
+  // Draws a name exactly as on Sandra's cards: italic Lora, centred, shrinks to fit.
+  function name(ctx, s, y, px) {
+    var size = px;
+    ctx.font = "italic 400 " + size + "px Lora";
+    while (ctx.measureText(s).width > 870 && size > 24) { size--; ctx.font = "italic 400 " + size + "px Lora"; }
+    ctx.fillStyle = "#fff1dd"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.shadowColor = "rgba(20,15,12,.5)"; ctx.shadowBlur = 4; ctx.shadowOffsetY = 1;
+    ctx.fillText(s, W / 2, y, 870);
+  }
+
+  call("open_card", { p_id: code }).then(function (rows) {
+    var c = rows && rows[0];
+    if (!c) { gone(); return; }
+    words(c.lang);
+    var n = Math.min(10, Math.max(1, c.card | 0));
+    var img = new Image();
+    img.src = "/card/img/" + L + "/card-" + (n < 10 ? "0" : "") + n + ".jpg";
+    var canvas = $("card"), ctx = canvas.getContext("2d");
+    var font = document.fonts && document.fonts.load ? document.fonts.load("italic 400 37px Lora").catch(function () {}) : Promise.resolve();
+    Promise.all([img.decode ? img.decode() : new Promise(function (ok) { img.onload = ok; }), font]).then(function () {
+      ctx.drawImage(img, 0, 0, W, H);
+      if (c.to_name) name(ctx, TEXT[L].forWord + " " + c.to_name, DEDICATION_Y[n] || 814, 37);
+      if (c.from_name) name(ctx, "— " + c.from_name, 1092, 36);
+      canvas.setAttribute("aria-label", TEXT[L].title);
+      $("cardBox").hidden = false;
+      $("links").hidden = false;
+    }).catch(gone);
+    if (c.note) {
+      var by = c.from_name ? TEXT[L].noteBy.replace("{name}", c.from_name) : TEXT[L].noteAnon;
+      $("note").textContent = "“" + c.note + "”";
+      var small = document.createElement("span");
+      small.className = "note-by"; small.style.display = "block"; small.style.fontStyle = "normal";
+      small.textContent = by;
+      $("note").appendChild(small);
+      $("note").hidden = false;
+    }
+  }).catch(gone);
+
+  $("save").addEventListener("click", function () {
+    $("card").toBlob(function (blob) {
+      if (!blob) return;
+      var file = new File([blob], TEXT[L].file, { type: "image/png" });
+      // Phones: the share sheet has "Save Image". Computers: a normal download.
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file] }).catch(function () {});
+        return;
+      }
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = TEXT[L].file;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    }, "image/png");
+  });
+
+  $("reportOpen").addEventListener("click", function () {
+    $("report").hidden = false;
+    $("reason").focus();
+  });
+  $("report").addEventListener("submit", function (e) {
+    e.preventDefault();
+    $("reportSend").disabled = true;
+    call("report_card", { p_id: code, p_reason: $("reason").value.trim() || null }).catch(function () {}).then(function () {
+      $("report").hidden = true; $("links").hidden = true; $("cardBox").hidden = true; $("note").hidden = true;
+      $("reported").textContent = TEXT[L].reported; $("reported").hidden = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>

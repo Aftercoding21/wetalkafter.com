@@ -71,6 +71,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/privacy/"/>
   </url>
   <url>
@@ -78,6 +79,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/privacy/"/>
   </url>
   <url>
@@ -85,6 +87,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/privacy/"/>
   </url>
   <url>
@@ -92,6 +95,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/conditions/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/termos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/terms/"/>
   </url>
   <url>
@@ -99,6 +103,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/conditions/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/termos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/terms/"/>
   </url>
   <url>
@@ -106,6 +111,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/conditions/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/termos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/terms/"/>
   </url>
   <url>
@@ -317,5 +323,21 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/perte-d-un-bebe/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/perda-de-um-bebe/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/losing-a-baby/"/>
+  </url>
+  <url>
+    <loc>https://wetalkafter.com/es/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://wetalkafter.com/es/terminos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wetalkafter.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/termos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/terms/"/>
   </url>
 </urlset>

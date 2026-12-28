@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6827635162">
+<title>Política de privacidad · After</title>
+<meta name="description" content="Qué guarda After, por qué, durante cuánto tiempo y qué puedes hacer.">
+<meta property="og:title" content="Política de privacidad · After">
+<meta property="og:description" content="Qué guarda After, por qué, durante cuánto tiempo y qué puedes hacer.">
+<meta property="og:image" content="https://wetalkafter.com/og.png">
+<meta property="og:url" content="https://wetalkafter.com/es/privacidad/">
+<link rel="canonical" href="https://wetalkafter.com/es/privacidad/">
+<meta name="theme-color" content="#ECE7DF">
+<link rel="alternate" hreflang="en" href="https://wetalkafter.com/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://wetalkafter.com/pt/privacidade/">
+<link rel="alternate" hreflang="fr" href="https://wetalkafter.com/fr/confidentialite/">
+<link rel="alternate" hreflang="es" href="https://wetalkafter.com/es/privacidad/">
+<link rel="alternate" hreflang="x-default" href="https://wetalkafter.com/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts.css">
+<style>
+  :root {
+    --cream: #ECE7DF; --paper: #F6F3EE; --line: #DDD6CB;
+    --forest: #2F4436; --brown: #875A47; --clay: #8A4F3A; --peach: #E9C3A6; --sage: #D8DDD5;
+    --ink: #2A2B28; --muted: #5F5B55; --error: #8A3B2E;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "DM Sans", -apple-system, system-ui, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; }
+  body { background: var(--cream); color: var(--ink); font: 400 17px/1.6 var(--sans); }
+  .wrap { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .narrow > * { max-width: 680px; }
+  section { padding: 72px 0; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--forest); margin: 0; }
+  h2 { font-size: clamp(32px, 5vw, 44px); line-height: 1.1; letter-spacing: -0.01em; margin-bottom: 14px; }
+  h3 { font-size: 26px; line-height: 1.2; margin: 6px 0 10px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--forest); text-underline-offset: 3px; }
+  a:hover { color: var(--brown); }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--clay); outline-offset: 3px; border-radius: 4px;
+  }
+  .label { font: 500 12px/1.8 var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  .rule { width: 32px; height: 1.5px; background: var(--brown); border: 0; margin: 4px 0 18px; }
+
+  /* Top */
+  header.top { padding: max(18px, env(safe-area-inset-top)) 0 0; }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; }
+  header.top .brand { display: block; line-height: 0; }
+  header.top .brand img { display: block; height: 32px; width: auto; }
+  header.top img { width: 52px; height: 52px; margin-left: -8px; display: block; }
+  header.top nav { display: flex; gap: 22px; font-size: 15px; }
+  header.top nav a { text-decoration: none; color: var(--muted); }
+  header.top nav a:hover { color: var(--forest); }
+  header.top nav .join { color: var(--forest); font-weight: 500; text-decoration: underline; }
+  header.top nav { align-items: center; }
+  header.top nav .langs { display: flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; letter-spacing: .04em; padding-left: 12px; border-left: 1px solid var(--line); }
+  header.top nav .langs strong { color: var(--forest); font-weight: 600; }
+  @media (max-width: 720px) {
+    header.top nav > a:not(.join) { display: none; }
+    header.top nav { gap: 12px; font-size: 14px; }
+    header.top .wrap { padding: 0 16px; gap: 12px; }
+    header.top .brand img { height: 28px; }
+    header.top nav .join { text-align: right; line-height: 1.3; }
+    header.top nav .langs { padding-left: 8px; gap: 4px; flex: none; }
+  }
+
+  /* Hero */
+  .hero { padding: 40px 0 84px; }
+  .hero .mark { width: 112px; height: 112px; margin: 0 0 28px -14px; display: block; }
+  .hero h1 { font: 300 clamp(44px, 9vw, 84px)/1.03 var(--serif); letter-spacing: -0.02em; max-width: 12ch; text-wrap: balance; margin-bottom: 26px; }
+  .hero h1 em { font-style: italic; color: var(--brown); }
+  .lede { font-size: 20px; max-width: 34em; margin-bottom: 30px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+  .button {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 22px;
+    border-radius: 10px; font: 600 16px var(--sans); text-decoration: none; border: 1.5px solid var(--forest);
+  }
+  .button.primary { background: var(--forest); color: #fff; }
+  .button.primary:hover { background: #3F5246; color: #fff; }
+  .button.outline { color: var(--forest); }
+  .facts { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 28px; }
+
+  /* Three parts */
+  .parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
+  @media (max-width: 860px) { .parts { grid-template-columns: 1fr; } }
+  .card { background: var(--paper); border-radius: 16px; padding: 26px 26px 18px; }
+  .card p:last-child { color: var(--muted); font-size: 15px; }
+
+  /* Promise */
+  .promise { background: var(--forest); color: var(--cream); }
+  .promise h2 { color: var(--cream); }
+  .promise .label { color: var(--peach); }
+  .promise .rule { background: var(--peach); }
+  .promise .big { font: 400 clamp(22px, 3vw, 27px)/1.45 var(--serif); max-width: 32em; margin-bottom: 30px; }
+  .promise ul { list-style: none; padding: 0; margin: 0 0 22px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 32px; max-width: 860px; }
+  @media (max-width: 720px) { .promise ul { grid-template-columns: 1fr; } }
+  .promise li { color: var(--sage); padding-left: 18px; position: relative; }
+  .promise li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 6px; height: 6px; border-radius: 3px; background: var(--peach); }
+  .promise li strong { color: #fff; font-weight: 500; }
+  .promise .small { color: var(--sage); font-size: 15px; max-width: 40em; }
+
+  /* Price */
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 30px 0 22px; }
+  @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
+  .plan { border-radius: 16px; padding: 26px; background: var(--paper); }
+  .plan.plus { background: transparent; border: 1.5px solid var(--line); }
+  .plan .price { font: 400 34px/1.1 var(--serif); color: var(--forest); margin: 4px 0 4px; }
+  .plan .price small { font: 400 16px var(--sans); color: var(--muted); }
+  .plan ul { margin: 16px 0 0; padding-left: 1.1em; }
+  .plan li { margin-bottom: 7px; }
+  .rules { max-width: 46em; color: var(--muted); font-size: 15px; }
+
+  /* FAQ */
+  details { border-top: 1px solid var(--line); padding: 4px 0; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; list-style: none; padding: 16px 32px 16px 0; font: 500 18px/1.4 var(--sans); position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font: 300 26px var(--sans); color: var(--brown); }
+  details[open] summary::after { content: "–"; }
+  details p { color: var(--ink); max-width: 40em; }
+
+  /* Join */
+  .join-box { background: var(--paper); border-radius: 16px; padding: 34px 30px; }
+  form { display: grid; gap: 14px; margin-top: 22px; max-width: 520px; }
+  label.field { display: grid; gap: 6px; font: 500 14px var(--sans); }
+  input[type=email], select {
+    min-height: 52px; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 0 14px;
+    font: 400 17px var(--sans); color: var(--ink); width: 100%;
+  }
+  .check { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; }
+  .check input { width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--forest); flex: none; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button.button { cursor: pointer; justify-self: start; }
+  button.button[disabled] { opacity: 0.6; cursor: default; }
+  .status { min-height: 1.5em; margin: 0; font-size: 15px; }
+  .status.error { color: var(--error); }
+  .thanks { font: 400 24px/1.4 var(--serif); color: var(--forest); }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 max(28px, env(safe-area-inset-bottom)); font-size: 14px; color: var(--muted); }
+  footer p { margin: 0 0 8px; }
+  footer strong { color: var(--ink); font-weight: 500; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .page h1 { font: 300 clamp(40px, 8vw, 68px)/1.05 var(--serif); letter-spacing: -0.02em; margin: 0 0 22px; max-width: 14ch; }
+  .page .lede { font-size: 19px; max-width: 36em; }
+  .blocks { display: grid; gap: 18px; margin-top: 34px; }
+  .block { background: var(--paper); border-radius: 16px; padding: 26px 26px 14px; }
+  .block h2 { font-size: 26px; line-height: 1.2; margin-bottom: 10px; }
+  .block ul { margin: 0 0 14px; padding-left: 20px; }
+  .block li { margin-bottom: 6px; }
+  .help-box { border: 1.5px solid var(--forest); border-radius: 16px; padding: 22px 26px 10px; margin-top: 18px; }
+  .story p { font: 400 20px/1.65 var(--serif); margin: 0 0 18px; max-width: 34em; }
+  .story p.beat { font-size: clamp(26px, 4vw, 32px); line-height: 1.3; color: var(--forest); margin: 34px 0; }
+  .story .note { font: 400 15px/1.6 var(--sans); color: var(--muted); margin-bottom: 34px; }
+  .story .help-box p { font: 400 17px/1.6 var(--sans); margin: 0 0 14px; }
+  .story .sign { font-style: italic; color: var(--brown); margin-top: 30px; }
+
+  .legal .draft { background: var(--peach); border-radius: 12px; padding: 12px 16px; font-size: 15px; margin-bottom: 22px; }
+  .legal h1 { margin-bottom: 10px; }
+  .legal h2 { font-size: 25px; line-height: 1.25; margin: 40px 0 10px; }
+  .legal h3 { font: 500 17px/1.4 var(--sans); color: var(--ink); margin: 24px 0 6px; }
+  .legal ul { padding-left: 1.2em; }
+  .legal li { margin-bottom: 6px; }
+  .legal .updated { color: var(--muted); font-size: 15px; margin-bottom: 26px; }
+  .legal .summary { background: var(--paper); border-radius: 16px; padding: 20px 22px; margin: 26px 0 8px; }
+  .legal .summary h2 { margin-top: 0; font-size: 22px; }
+  .legal .summary ul { margin-bottom: 0; }
+  .legal mark { background: #F3DCC9; color: var(--ink); padding: 0 3px; border-radius: 3px; }
+  .legal table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 18px; }
+  .legal th, .legal td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  .legal th { font-weight: 500; color: var(--muted); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .legal .table-scroll { overflow-x: auto; }
+  /* 2026-10-18: footer crisis lines and easier-to-tap links */
+  footer .crisis { line-height: 1.7; margin-bottom: 14px; }
+  footer a { display: inline-block; padding: 6px 0; }
+  @media (max-width: 720px) { footer p { line-height: 2.1; } footer a { padding: 10px 2px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="After, inicio"><img src="/images/wordmark.png" width="93" height="32" alt="After"></a>
+    <nav aria-label="En esta página">
+      <a class="join" href="/download/">Descarga la app</a>
+      <span class="langs"><a href="/privacy/" lang="en" hreflang="en" aria-label="English">EN</a><span aria-hidden="true">·</span><a href="/pt/privacidade/" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a><span aria-hidden="true">·</span><a href="/fr/confidentialite/" lang="fr" hreflang="fr" aria-label="Français">FR</a><span aria-hidden="true">·</span><strong lang="es" aria-current="true">ES</strong></span>
+    </nav>
+  </div>
+</header>
+
+<main class="page legal">
+  <section>
+    <div class="wrap narrow">
+
+      <h1>Política de privacidad</h1>
+      <p class="updated">Última actualización: 28 de diciembre de 2026</p>
+
+      <p class="lede">After es un lugar para personas que han perdido a alguien, o cuya vida cambió cuando algo terminó. Lo que compartes aquí suele ser lo más íntimo que tienes. Esta página explica con claridad qué guardamos, por qué, durante cuánto tiempo y qué puedes hacer al respecto.</p>
+
+      <section class="summary">
+        <h2>En resumen</h2>
+        <ul>
+          <li><strong>Ninguna IA</strong> lee tus conversaciones ni aprende de lo que compartes.</li>
+          <li><strong>Sin rastreo, y nunca vendemos tus datos.</strong> Solo recuentos sencillos de uso con “Ayudar a mejorar After”, que puedes desactivar.</li>
+          <li>Tus <strong>recuerdos son privados</strong>. Solo tú los ves, salvo que compartas alguno.</li>
+          <li><strong>Los mensajes de los grupos se borran</strong> 15 minutos después de que termina cada encuentro.</li>
+          <li><strong>Nunca guardamos tu número de celular</strong>, solo un código cifrado a partir de él.</li>
+          <li>Una persona de nuestro equipo lee mensajes <strong>solo</strong> cuando alguien los denuncia o toca “Me preocupa esta persona”.</li>
+          <li>Puedes <strong>eliminar tu cuenta</strong> en la app cuando quieras, y todo lo tuyo se va con ella.</li>
+        </ul>
+      </section>
+
+      <h2>Quiénes somos</h2>
+      <p>After lo gestiona Sandra Lopez, desde Italia, con el nombre We Talk After. Cuando abra la empresa de After, se hará cargo y esta página lo dirá. Decidimos cómo se usa tu información, lo que nos convierte en “responsables del tratamiento” según la ley de protección de datos: el RGPD de la UE, y el RGPD del Reino Unido para las personas que viven allí.</p>
+      <p>Estamos designando un representante en el Reino Unido para la protección de datos. Mientras tanto, puedes escribirnos sobre cualquier cosa relacionada con tus datos a <a href="mailto:hello@wetalkafter.com">hello@wetalkafter.com</a>.</p>
+      <p>Preguntas, solicitudes o inquietudes sobre tus datos: <a href="mailto:privacy@wetalkafter.com">privacy@wetalkafter.com</a>. Respondemos en un plazo de un mes, normalmente mucho antes.</p>
+
+      <h2>Qué guardamos y por qué</h2>
+
+      <h3>Cuando te registras</h3>
+      <ul>
+        <li><strong>Tu correo electrónico y tu contraseña</strong>, para iniciar tu sesión y enviarte un enlace si olvidas la contraseña. Tu contraseña se guarda cifrada; no podemos leerla.</li>
+        <li><strong>Tu nombre de usuario.</strong> Es el único nombre que ven los demás. Sin fotos.</li>
+        <li><strong>Tu pérdida, solo si decides añadirla más tarde en Ajustes</strong> (a quién o qué perdiste, y más o menos cuándo). No te la pedimos al registrarte.</li>
+        <li><strong>Que dijiste que tienes 18 años o más.</strong></li>
+        <li><strong>Un código cifrado de tu número de celular.</strong> Enviamos tu número a nuestro proveedor de mensajes de texto para mandarte un código de 6 cifras, y después guardamos solo un código creado a partir de él que no se puede convertir de nuevo en el número. Sirve para una sola cosa: impedir que vuelvan las cuentas expulsadas.</li>
+        <li><strong>Un código aleatorio para tu teléfono.</strong> La app lo crea la primera vez que se abre. No dice nada de ti ni de tu teléfono. Lo usamos para volver a pedirte el código por SMS cuando inicias sesión en un teléfono nuevo, y para limitar las cuentas nuevas a 3 por teléfono al mes (guardamos una copia cifrada durante 30 días).</li>
+        <li><strong>Una comprobación rápida de que eres una persona.</strong> Cuando te registras o inicias sesión, Cloudflare comprueba que eres una persona y no un programa. Mira señales de tu navegador o de tu teléfono, nunca lo que escribes. Consulta “Mantener After humano” más abajo.</li>
+      </ul>
+
+      <h3>Cuando usas After</h3>
+      <ul>
+        <li><strong>Grupos:</strong> los grupos que creas o reservas, tu lugar en una lista de espera y los mensajes escritos en ellos. Los mensajes se borran para todos 15 minutos después de que termina el encuentro. El grupo en sí se borra un día después. Si organizas un encuentro e invitas a alguien, guardamos el código de invitación y quién lo usó; el grupo ve con quién vino la persona invitada.</li>
+        <li><strong>Conversar:</strong> con quién te encontraste, si dijiste que volverías a hablar (nadie más ve tu respuesta), las personas que marcaste con una estrella, tus chats privados, si activaste “Estoy disponible para conversar” y las solicitudes para hablar.</li>
+        <li><strong>Recuerdos:</strong> tus espacios y recuerdos: textos, fotos, videos, notas de voz y archivos, con las palabras y fechas que añades. Solo tú puedes verlos. Si compartes un recuerdo con alguien de Tu gente, esa persona puede ver ese recuerdo. Si creas un enlace privado, cualquiera que tenga el enlace puede ver ese único recuerdo hasta que desactives el enlace.</li>
+        <li><strong>Seguridad:</strong> las denuncias, con los mensajes a los que se refieren; las conversaciones señaladas con “Me preocupa esta persona”; las personas que has ocultado; las expulsiones y bloqueos de un grupo; y nuestras decisiones, advertencias, suspensiones y apelaciones.</li>
+        <li><strong>Las ideas y problemas que nos envías</strong> desde “¿Una idea o un problema?”, nuestra respuesta y si nos permitiste responderte.</li>
+        <li><strong>Voluntariado:</strong> si te ofreces a ayudar, lo que escribiste y nuestra decisión.</li>
+        <li><strong>Volver:</strong> cuando escribes en un chat o en un grupo, anotamos la semana, con tu cuenta, para poder contar cuántas personas vuelven la semana siguiente. El equipo solo ve totales semanales.</li>
+        <li><strong>“¿Sentiste que te entendieron?”</strong> Tu respuesta se guarda sin tu cuenta ni tu nombre, así que no se puede relacionar contigo. Solo anotamos, con tu cuenta, cuándo te lo preguntamos por última vez, para que sea como mucho una vez por semana.</li>
+        <li><strong>Ayudar a mejorar After (puedes desactivarlo):</strong> está activado en las cuentas nuevas, y puedes desactivarlo en Ajustes cuando quieras. Mientras está activado, la app cuenta algunos momentos: un chat iniciado, un grupo al que te uniste o no (con un motivo fijo, como “grupo completo”), un ejercicio de Calma iniciado, terminado o detenido antes del final, un sonido que no se pudo reproducir y los cierres inesperados de la app. Cada recuento contiene solo el momento, el día y un código aleatorio para que un reintento no se cuente dos veces. Nunca tu cuenta, tu nombre, con quién hablas, tus grupos, tus recuerdos, tus mensajes ni nada de lo que escribes. Nuestra base de datos comprueba con tu cuenta que está activado, pero no guarda quién envió un recuento. Los recuentos se quedan en nuestra propia base de datos (Supabase, Londres), no en una empresa de analítica. El equipo ve totales de 7 o 30 días, redondeados a 5, y cualquier cifra menor de 5 aparece como “menos de 5”. Al desactivarlo, se detiene en el acto.</li>
+        <li><strong>After+:</strong> si te suscribes, un identificador de compra vinculado a tu cuenta, qué suscripción tienes, su precio, moneda y país, y cuándo empezó, se renueva o termina. Apple o Google cobran el pago; nunca vemos tu tarjeta. RevenueCat, el servicio que nos avisa cuando una suscripción empieza o termina, recibe los mismos datos de compra y datos técnicos como el tipo de teléfono y la versión de la app, nunca tus mensajes, tus recuerdos ni nada sobre tu salud. También guardamos si pediste que te avisáramos cuando After+ estuviera disponible.</li>
+      </ul>
+
+      <h3>Mantener After humano</h3>
+      <p>After es solo para personas reales, así que comprobamos, con discreción, que nadie sea un programa o una IA que se hace pasar por una persona:</p>
+      <ul>
+        <li><strong>La comprobación de Cloudflare</strong> se hace cuando te registras, cuando inicias sesión y antes de empezar a hablar (como mucho, una vez al día aproximadamente). Guardamos la fecha y la hora de la última vez que la superaste.</li>
+        <li><strong>Señales de una máquina.</strong> La app se fija en cómo se escribió un mensaje: si un mensaje largo aparece de golpe, o si las teclas se pulsan a un ritmo perfecto, de máquina. Solo nos llega esa señal, nunca tus pulsaciones ni sus tiempos. También anotamos respuestas largas muy rápidas, muchos mensajes en un minuto y actividad casi a todas las horas del día. Nunca miramos lo que escribes para esto.</li>
+        <li>Cuando varias señales se acumulan en un día, simplemente se te pide que vuelvas a hacer la comprobación, y una persona de nuestro equipo puede revisar la cuenta. Nadie es expulsado automáticamente por estas señales. Se borran a los 30 días.</li>
+      </ul>
+
+      <h3>Si nos pides que te avisemos cuando abra After</h3>
+      <p>Tu correo electrónico y el país que elegiste en wetalkafter.com. Lo usamos para una sola cosa: avisarte cuando After abra donde vives. También podemos escribirte si hay algo importante que debas saber sobre After o sobre tu información. No enviamos correos promocionales. Puedes pedirnos que lo borremos cuando quieras.</p>
+
+      <h3>En tu teléfono</h3>
+      <p>La app guarda algunas cosas pequeñas en tu teléfono para funcionar bien: que tienes la sesión iniciada, de qué país mostrar las líneas de crisis, la pestaña y el espacio en los que estuviste por última vez, y los recordatorios de tus grupos (los crea tu propio teléfono, a las horas de los grupos que reservaste). No salen de tu teléfono, salvo el código aleatorio del teléfono descrito más arriba.</p>
+
+      <h3>Lo que no recogemos</h3>
+      <p>Ni ubicación, ni contactos, ni identificadores publicitarios, ni herramientas externas de analítica o rastreo, ni grabaciones o capturas de pantalla, ni fotos tuyas. El micrófono y tus fotos solo se usan cuando decides grabar una nota de voz o añadir una foto.</p>
+
+      <h3>Información sensible</h3>
+      <p>El duelo lo toca todo, así que lo que escribes puede revelar cosas sobre tu salud, tus creencias, tus relaciones o tu familia. Tratamos todo lo que compartes en After como sensible, y solo lo usamos para que After funcione para ti y para mantener a las personas a salvo.</p>
+      <p><strong>Tu consentimiento, función por función.</strong> Te pedimos tu consentimiento expreso por separado: la primera vez que escribes en un grupo, la primera vez que escribes en Conversar y la primera vez que guardas un recuerdo. No necesitas aceptar nada para registrarte, unirte a un grupo y leer, o usar Calma, el Rincón de lectura y Ayuda.</p>
+      <p>Puedes retirar cada consentimiento cuando quieras en Ajustes → Lo que aceptaste, tan fácilmente como lo diste. Tu cuenta y todo lo que no necesita ese consentimiento se mantienen. Retirarlo para los grupos significa que no puedes escribir en los grupos. Retirarlo para Conversar borra tus mensajes de Conversar. Retirarlo para los recuerdos borra tus recuerdos y sus archivos, y la app te ofrece descargarlos antes. Retirarlo no hace ilícito lo que ocurrió antes.</p>
+      <p>Para poder demostrar que aceptaste, guardamos un registro de cada consentimiento y de cada retirada: tu cuenta, cuál, la fecha y la hora, y qué versión del texto viste. Nunca tus mensajes.</p>
+
+      <h2>Nuestras bases legales</h2>
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>Qué</th><th>Por qué podemos hacerlo</th></tr></thead>
+        <tbody>
+          <tr><td>Tu cuenta, los grupos, Conversar y Recuerdos</td><td>Para prestarte el servicio que pediste (un contrato contigo), con tu consentimiento expreso para todo lo sensible que compartes, pedido por separado para los grupos, Conversar y los recuerdos.</td></tr>
+          <tr><td>Datos de compra de After+</td><td>Para prestarte la suscripción que compraste (un contrato contigo), y nuestras obligaciones legales de conservar registros de ventas.</td></tr>
+          <tr><td>Registros de tu consentimiento</td><td>Nuestra obligación legal de poder demostrar que aceptaste, y nuestro interés legítimo en defendernos si alguna vez se pone en duda.</td></tr>
+          <tr><td>El código cifrado del teléfono, un identificador aleatorio de cada teléfono que usa tu cuenta, los correos y teléfonos expulsados, las denuncias y las decisiones</td><td>Nuestro interés legítimo, y el tuyo, en mantener After seguro y en impedir que vuelvan las personas expulsadas.</td></tr>
+          <tr><td>Leer una conversación denunciada o señalada</td><td>Nuestro interés legítimo en mantener a las personas a salvo y nuestras obligaciones legales como servicio en línea, con tu aceptación de estas normas al registrarte.</td></tr>
+          <tr><td>Conservar registros de las decisiones</td><td>Las obligaciones legales de los servicios en línea de explicar sus decisiones y permitir apelaciones.</td></tr>
+          <tr><td>Recuentos de uso de “Ayudar a mejorar After”</td><td>Nuestro interés legítimo en que After funcione y en mejorarlo. Puedes desactivarlo en Ajustes cuando quieras.</td></tr>
+          <tr><td>Recuentos semanales de regreso y respuestas a “¿Sentiste que te entendieron?”</td><td>Nuestro interés legítimo en saber si After ayuda a las personas, usando solo totales.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Sin IA y sin vender nada</h2>
+      <p>Ninguna IA te escribe, lee tus chats o tus recuerdos, ni aprende de ellos. El peligro se detecta con una lista corta de palabras que escribimos nosotros mismos: si escribes una, la app te muestra <em>a ti</em> una línea de crisis, y no se avisa a nadie más. Nunca vendemos tu información, nunca la usamos para publicidad y nunca dejamos que las empresas con las que trabajamos la usen para entrenar una IA.</p>
+      <p>Como muchos equipos pequeños, usamos herramientas de IA para ayudar a diseñar y construir la app. Eso nunca incluyó nada de lo que compartes.</p>
+
+      <h2>Quién más la trata</h2>
+      <p>Algunas empresas nos ayudan a que After funcione. Solo tratan tu información siguiendo nuestras instrucciones, con contratos que las obligan a protegerla.</p>
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>Empresa</th><th>Para qué</th><th>Dónde</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase</td><td>Nuestra base de datos, el inicio de sesión, el almacenamiento de los archivos de los recuerdos, pequeñas funciones de servidor y los recuentos de uso. Como cualquier servidor, los suyos ven la dirección de internet (IP) de tu dispositivo cuando la app se conecta, y pueden guardarla poco tiempo en registros técnicos. No la añadimos a los recuentos de uso.</td><td>Servidores en Londres, Reino Unido</td></tr>
+          <tr><td>Twilio</td><td>Enviar el código de 6 cifras a tu teléfono (ven tu número para enviarlo)</td><td>Estados Unidos</td></tr>
+          <tr><td>Resend</td><td>Enviar los correos de la cuenta, como el enlace para crear una contraseña nueva (ven tu correo para enviarlo)</td><td>Irlanda (UE), empresa en Estados Unidos</td></tr>
+          <tr><td>Sentry</td><td>Informes de errores de la app: el error, el tipo de teléfono y la versión de la app, nunca tus mensajes ni nada de lo que escribes</td><td>Unión Europea</td></tr>
+          <tr><td>Cloudflare</td><td>La comprobación rápida de que eres una persona (Turnstile), y la protección de este sitio web frente a ataques y bots</td><td>Red mundial, empresa en Estados Unidos</td></tr>
+          <tr><td>Proton</td><td>Nuestro correo @wetalkafter.com</td><td>Suiza</td></tr>
+          <tr><td>RevenueCat</td><td>Llevar el control de las suscripciones a After+ compradas en el App Store y Google Play</td><td>Estados Unidos</td></tr>
+          <tr><td>Apple y Google</td><td>Llevar la app a tu teléfono a través de sus tiendas, y cobrar el pago de After+</td><td>Según sus propias políticas de privacidad</td></tr>
+          <tr><td>GitHub</td><td>Alojar este sitio web, detrás de Cloudflare (pueden registrar las direcciones IP de los visitantes por seguridad)</td><td>Estados Unidos</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Cuando la información sale del Reino Unido o del Espacio Económico Europeo, usamos las garantías legales que exige la ley, como el Acuerdo de Transferencia Internacional de Datos del Reino Unido y las Cláusulas Contractuales Tipo de la UE. Puedes pedirnos una copia.</p>
+      <p>Solo compartimos información con la policía u otras autoridades si la ley lo exige, o si creemos que la vida de alguien corre un peligro inmediato.</p>
+
+      <h2>Quién en After puede leer qué</h2>
+      <p>Una persona de nuestro equipo lee mensajes solo cuando:</p>
+      <ul>
+        <li>alguien los denuncia (los mensajes de alrededor del denunciado, de todas las personas de esa conversación, se adjuntan a la denuncia, incluidos los tuyos si formabas parte de ella), o</li>
+        <li>alguien toca “Me preocupa esta persona”, lo que señala esa conversación, o</li>
+        <li>alguien denuncia un recuerdo que se compartió con esa persona.</li>
+      </ul>
+      <p>No leemos nada más: ni tus recuerdos, ni tus chats privados, ni tus grupos.</p>
+
+      <h2>Cuánto tiempo guardamos las cosas</h2>
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>Qué</th><th>Cuánto tiempo</th></tr></thead>
+        <tbody>
+          <tr><td>Mensajes de los grupos</td><td>15 minutos después de que termina el encuentro. El grupo en sí, un día.</td></tr>
+          <tr><td>Mensajes de los chats privados</td><td>Mientras el chat siga ahí para que ambos lo lean. Cuando un chat ha terminado, se borra un año después. Si eliminas tu cuenta, tus mensajes en él se borran en el acto.</td></tr>
+          <tr><td>Recuerdos y sus archivos</td><td>Hasta que los borres, o borres tu cuenta</td></tr>
+          <tr><td>“Estoy disponible para conversar”</td><td>6 horas; después se desactiva</td></tr>
+          <tr><td>Señales de una máquina, y los códigos cifrados del teléfono para el límite de 3 cuentas</td><td>30 días</td></tr>
+          <tr><td>Ideas y problemas que nos envías</td><td>Un año</td></tr>
+          <tr><td>Denuncias, señalamientos y decisiones</td><td>Un año después de cerrarse</td></tr>
+          <tr><td>Recuentos de uso de “Ayudar a mejorar After”</td><td>30 días, borrados automáticamente cada noche. Después, solo se guardan totales diarios: números, sin nada sobre nadie.</td></tr>
+          <tr><td>Las semanas en que escribiste en un chat o un grupo</td><td>Hasta que elimines tu cuenta</td></tr>
+          <tr><td>Los datos de tu cuenta</td><td>Hasta que elimines tu cuenta</td></tr>
+          <tr><td>Tu correo en la lista “avísame cuando abra”</td><td>El tiempo necesario para avisarte cuando After abra. Puedes pedirnos que lo borremos cuando quieras.</td></tr>
+          <tr><td>El código cifrado del teléfono y los identificadores de correo y teléfono de una cuenta expulsada</td><td>Mientras dure la expulsión, para que la persona no pueda volver a registrarse</td></tr>
+          <tr><td>Datos de compra de After+</td><td>Mientras tengas una cuenta, y el tiempo que la ley nos obligue a conservar registros de ventas</td></tr>
+          <tr><td>Registros de tu consentimiento</td><td>Seis años después de que lo retires o elimines tu cuenta; después se borran automáticamente</td></tr>
+          <tr><td>Cuando borras algo</td><td>Se elimina de nuestros sistemas activos. Para pedirnos que borremos tus datos, escribe a <a href="mailto:privacy@wetalkafter.com">privacy@wetalkafter.com</a>.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Eliminar tu cuenta</h2>
+      <p>En la app, ve a Ajustes → Eliminar mi cuenta. Tu cuenta, tu nombre de usuario, tu pérdida, tus espacios, recuerdos y archivos, lo que has compartido, los enlaces, tus lugares en los grupos y tu gente se borran en el acto. Todo lo que escribiste en chats y grupos también se borra. Antes de eliminarla, puedes guardar todos tus recuerdos en un solo archivo desde Ajustes → Guardar todos mis recuerdos.</p>
+
+      <h2>Tus derechos</h2>
+      <p>Puedes pedirnos que:</p>
+      <ul>
+        <li>te demos una copia de la información que tenemos sobre ti;</li>
+        <li>corrijamos lo que esté mal;</li>
+        <li>borremos tu información (también puedes hacerlo tú en la app);</li>
+        <li>te demos tu información en un formato que puedas llevarte a otro sitio;</li>
+        <li>dejemos de usarla o limitemos su uso, o te opongas a cómo la usamos.</li>
+      </ul>
+      <p>Escribe a <a href="mailto:privacy@wetalkafter.com">privacy@wetalkafter.com</a>. Es gratis, y te responderemos en un plazo de un mes.</p>
+      <p>Si no estás conforme con cómo hemos tratado tu información, cuéntanoslo primero, por favor. También puedes presentar una reclamación ante la autoridad de protección de datos: en España, la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>); en el Reino Unido, la Information Commissioner’s Office (<a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>); en Francia, la CNIL (<a href="https://www.cnil.fr/fr/plaintes">cnil.fr</a>); en Irlanda, la Data Protection Commission (<a href="https://www.dataprotection.ie">dataprotection.ie</a>); en Brasil, la ANPD (<a href="https://www.gov.br/anpd">gov.br/anpd</a>).</p>
+
+      <p>Si vives en México: este es nuestro aviso de privacidad. La responsable de tus datos es Sandra Lopez (We Talk After); su domicilio está en el <a href="/es/terminos/#aviso-legal">aviso legal</a>. Usamos tus datos solo para las finalidades descritas en esta página, todas necesarias para el servicio, y los datos sobre tu salud y tu pérdida solo con el consentimiento expreso que nos das en la app. Tu información se guarda y se trata fuera de México, en los lugares indicados en “Quién más la trata”; esas empresas la tratan por encargo nuestro. Para ejercer tus derechos de acceso, rectificación, cancelación u oposición (derechos ARCO), o retirar tu consentimiento, escribe a <a href="mailto:privacy@wetalkafter.com">privacy@wetalkafter.com</a> desde el correo de tu cuenta, diciendo qué nos pides; te responderemos en un máximo de 20 días hábiles. Si cambiamos este aviso, te lo diremos en la app. También puedes acudir a la autoridad de protección de datos de México, la Secretaría Anticorrupción y Buen Gobierno.</p>
+
+      <p>Si vives en Estados Unidos: nuestra <a href="/health-data/">política de privacidad de datos de salud del consumidor</a> (en inglés) explica la información de salud que After puede guardar y tus derechos según leyes estatales como la My Health My Data Act de Washington.</p>
+
+      <p>Si vives en Canadá: la persona responsable de proteger la información personal en After es nuestra fundadora, en <a href="mailto:privacy@wetalkafter.com">privacy@wetalkafter.com</a>. Tu información se guarda y se trata fuera de Canadá, en los lugares indicados en “Quién más la trata”. Puedes pedir verla o corregirla, y retirar tu consentimiento cuando quieras eliminando tu cuenta. También puedes presentar una reclamación ante la Office of the Privacy Commissioner of Canada (<a href="https://www.priv.gc.ca">priv.gc.ca</a>) o, en Quebec, ante la Commission d’accès à l’information (<a href="https://www.cai.gouv.qc.ca">cai.gouv.qc.ca</a>).</p>
+
+      <p>Si vives en Brasil: la ley de protección de datos de Brasil (LGPD) se aplica a tu información. Puedes pedirnos que confirmemos si tenemos información sobre ti, verla, corregirla, borrarla, llevarla a otro sitio o saber con quién la compartimos, y puedes retirar tu consentimiento cuando quieras. Solo usamos la información sobre tu salud y tu pérdida porque lo aceptaste al registrarte. Tu información se guarda y se trata fuera de Brasil, en los lugares indicados en “Quién más la trata”. La persona encargada de la protección de datos (el “encarregado”) es nuestra fundadora, en <a href="mailto:privacy@wetalkafter.com">privacy@wetalkafter.com</a>. También puedes presentar una reclamación ante la ANPD (<a href="https://www.gov.br/anpd">gov.br/anpd</a>).</p>
+
+      <h2>Mantenerla segura</h2>
+      <p>Todo se envía cifrado. Las reglas de nuestra base de datos hacen que cada persona solo pueda acceder a su propia información, y las hemos probado para que, por ejemplo, nadie más pueda abrir tus recuerdos. Los archivos se muestran mediante enlaces que dejan de funcionar al cabo de una hora. Solo un número reducido de personas de nuestro equipo puede leer las denuncias, y nadie puede leer nada más.</p>
+
+      <h2>Edad</h2>
+      <p>After es para personas de 18 años o más. Si sabemos que alguien menor de 18 años tiene una cuenta, la cerramos y borramos su información.</p>
+
+      <h2>Este sitio web</h2>
+      <p>wetalkafter.com no usa herramientas de analítica ni rastreo. El enlace de descarga (wetalkafter.com/download) solo suma uno a un total diario, por tipo de dispositivo (iPhone, Android o computadora) y por dónde se compartió el enlace, como la bio de nuestro Instagram. Sin cookies, y no se guarda nada sobre ti, ni siquiera tu dirección IP. Está protegido por Cloudflare, que puede poner una pequeña cookie de seguridad para distinguir a las personas de los bots; nunca se usa para publicidad ni para seguirte por otros sitios. Si dejas tu correo para saber cuándo abre After, va directamente a nuestra propia base de datos en Londres, no a una empresa de listas de correo. Sus fuentes tipográficas se sirven desde el propio sitio, así que ninguna otra empresa se entera de tu visita. No te rastreamos entre sitios web ni apps, así que las señales “Do Not Track” de tu navegador no cambian nada. Si abres un recuerdo que alguien compartió contigo, la página carga solo ese recuerdo.</p>
+
+      <h2>Cambios</h2>
+      <p>Si cambiamos esta política de una forma que importe, te lo diremos en la app antes de que entre en vigor. La fecha de arriba indica cuándo cambió por última vez.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="crisis"><strong>¿En peligro ahora?</strong> Llama al <span class="num">112</span> (España) o al <span class="num">911</span> (México).<br><strong>¿Necesitas hablar con alguien?</strong> En España, <span class="num">024</span>, gratis, a cualquier hora. En México, Línea de la Vida, <span class="num">800 911 2000</span>. <a href="/support/">Otros países</a></p>
+    <p><strong>After.</strong> We talk after. · <a href="/">Inicio (en inglés)</a> · <a href="/es/terminos/">Términos</a> · <a href="/es/terminos/#aviso-legal">Aviso legal</a> · <a href="https://www.instagram.com/wetalkafter/" rel="me">Instagram</a> · <a href="mailto:hello@wetalkafter.com">hello@wetalkafter.com</a> · © 2026</p>
+  </div>
+</footer>
+</body>
+</html>
